@@ -6,7 +6,6 @@ showt = ["show", "--tool", "difft"]
 
 [git]
 private-commits = "private"
-sign-on-push = true
 
 [merge-tools.difft]
 diff-args = ["--color=always", "$left", "$right"]
@@ -32,6 +31,9 @@ concat(
   diff.git(),
 )
 '''
+
+[revsets]
+git-sign-on-push = "~signed() & mine()"
 
 [revset-aliases]
 private = "mutable() & subject(regex:'\\[(hide|dev|mega|wip|todo|fun)\\].*')"
