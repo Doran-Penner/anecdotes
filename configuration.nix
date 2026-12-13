@@ -274,7 +274,7 @@
 			commonAttrs
 			// {
 				repositoryFile = config.age.secrets."restic/repo-remote".path;
-				extraOptions = ["sftp.args='-i ${config.users.users.doran.home}/.ssh/id_ed25519'"];
+				extraOptions = ["sftp.args='-i ${config.users.users.doran.home}/.ssh/legionix-rsyncnet-mainbackup'"];
 			};
 	};
 
