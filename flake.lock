@@ -41,17 +41,18 @@
         "crane": "crane",
         "flake-parts": "flake-parts",
         "import-tree": "import-tree",
+        "kmscon-upstream": "kmscon-upstream",
         "nixpkgs": [
           "nixpkgs"
         ],
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796583441,
-        "narHash": "sha256-6cezNaNv+jHJj/Q0uNv/As1L85IhLQhxT/D2KPud8Hw=",
+        "lastModified": 1797153536,
+        "narHash": "sha256-+V4LTUm8PmJL7NSTWmfJHu1sk/tc/ckRkWSbP00tktU=",
         "ref": "refs/heads/main",
-        "rev": "c3011df9d1df0a1fb9c4bb75a8c009e9d09f533b",
-        "revCount": 203,
+        "rev": "daf998f1059831b6e2fb681333dfd4953b6d2864",
+        "revCount": 232,
         "type": "git",
         "url": "https://codeberg.org/wvhulle/bootvine"
       },
@@ -119,11 +120,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796983749,
-        "narHash": "sha256-sJRDeQ05wqmMuorR3o0O9v8gTiovW/vf7a9yQhyiRIg=",
+        "lastModified": 1797147757,
+        "narHash": "sha256-W0cFtxZ+l4kMAH6jMLL9arBt88+RmlcP5mafZZqPHxE=",
         "owner": "wamserma",
         "repo": "flake-programs-sqlite",
-        "rev": "3b670e8073d65ec064e1ade6f0449b3074debff3",
+        "rev": "7abfa87f398918de25a61265cc26528f6c4f3db6",
         "type": "github"
       },
       "original": {
@@ -168,13 +169,29 @@
         "type": "github"
       }
     },
+    "kmscon-upstream": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797022337,
+        "narHash": "sha256-y5XXc77IWSUbZVwwfreYki71xsVl6WduIGmaq9j2RvU=",
+        "owner": "kmscon",
+        "repo": "kmscon",
+        "rev": "8f6af4273d01b77ca3b5b955118cd75bf2ea36ce",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kmscon",
+        "repo": "kmscon",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796799557,
-        "narHash": "sha256-rrW2cA6jM5VYd2NOOsqf+MhcY+SbEPWKqzGN5HQ7pIY=",
+        "lastModified": 1796961681,
+        "narHash": "sha256-qKfKNbrQdLlr6oLhAnLBy0DauTxLahtUDAolnDLX+2s=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "1a679097240bd2402722c2ee3340320ee9b770c5",
+        "rev": "d80303f81960ce9fb2a936d5346dc2d84b847b6f",
         "type": "github"
       },
       "original": {
